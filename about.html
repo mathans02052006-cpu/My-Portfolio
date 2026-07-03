@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>About | Mathan S</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Mathan <span>S</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a class="active" href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburg" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        <div class="dropdown" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button class="close-menu" onclick="toggleMenu()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="section">
+            <h1 class="section-title" data-aos="fade-up">About Me</h1>
+            <div class="section-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="info-card">
+                    <h3>Who I am</h3>
+                    <p>Hi, I'm Mathan — an Electronics and Communication Engineering student focused on embedded systems, robotics, and communication technologies. I enjoy taking practical engineering ideas from concept to prototype.</p>
+                </div>
+                <div class="info-card">
+                    <h3>My journey</h3>
+                    <p>I am studying at V.S.B College of Engineering, Coimbatore, with a current CGPA of 8.3 up to the 5th semester. I have completed internships at BSNL and AB Technologies, presented a technical paper, and earned a Java Programming certification.</p>
+                </div>
+            </div>
+            <div class="section-grid" data-aos="fade-up" data-aos-delay="200">
+                <div class="info-card">
+                    <h3>What I value</h3>
+                    <p>I value hard work, practical learning, and clear communication. I love working on electronics projects that solve real problems and learning new tools and programming languages along the way.</p>
+                </div>
+                <div class="info-card">
+                    <h3>Core strengths</h3>
+                    <p>Embedded systems, analog & digital circuits, Arduino prototyping, communication systems, and software skills with C, Java, and Python.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 0,
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Experience | Mathan S</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Mathan <span>S</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a class="active" href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburg" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        <div class="dropdown" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button class="close-menu" onclick="toggleMenu()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="section">
+            <h1 class="section-title" data-aos="fade-up">Experience</h1>
+            <div class="section-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="info-card">
+                    <h3>Web Development Intern</h3>
+                    <p>Proplus Technologies</p>
+                    <p>Developed web pages using front-end development tools.</p>
+                    <p><strong>02/01/2026 – 12/01/2026</strong></p>
+                </div>
+                <div class="info-card">
+                    <h3>ES–IoT Intern</h3>
+                    <p>Emglitz Technologies</p>
+                    <p>Developed predictive models using embedded systems and IoT.</p>
+                    <p><strong>11/06/2025 – 28/06/2025</strong></p>
+                </div>
+                <div class="info-card">
+                    <h3>Artificial Intelligence Intern</h3>
+                    <p>ADOVI</p>
+                    <p>Conducted real-time data analysis projects and optimized ML algorithms for actionable insights.</p>
+                    <p><strong>08/03/2024 – 28/04/2024</strong></p>
+                </div>
+                <div class="info-card">
+                    <h3>Technical Workshop</h3>
+                    <p>Chennai Institute of Technology (CIT)</p>
+                    <p>Participated in advanced technical workshops covering embedded systems, IoT applications, and real-time data processing.</p>
+                    <p><strong>2025</strong></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 0,
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

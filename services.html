@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Services | Mathan S</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Mathan <span>S</span></div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a class="active" href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburg" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        <div class="dropdown" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button class="close-menu" onclick="toggleMenu()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="section">
+            <h1 class="section-title" data-aos="fade-up">Services</h1>
+            <div class="services-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-card">
+                    <h3>Embedded System Design</h3>
+                    <p>Develop microcontroller-based solutions for automation, IoT, and robotics projects using Arduino and embedded C.</p>
+                </div>
+                <div class="service-card">
+                    <h3>IoT Prototyping</h3>
+                    <p>Create connected devices and sensor systems that collect data, communicate over networks, and enable remote monitoring.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Electronics Project Support</h3>
+                    <p>Assist with analog and digital circuit design, PCB-level prototyping, and communication system fundamentals.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Technical Research & Presentations</h3>
+                    <p>Deliver clear technical documentation and presentations for academic projects and symposium participation.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 0,
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+
+</html>

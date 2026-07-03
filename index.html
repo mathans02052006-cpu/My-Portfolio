@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Mathan S | Electronics & Communication Portfolio</title>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Mathan <span> S</span></div>
+        <div class="nav-links">
+            <a class="active" href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <button class="hamburg" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+        <div class="dropdown" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="experience.html">Experience</a>
+            <a href="skills.html">Skills</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button class="close-menu" onclick="toggleMenu()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="hero">
+            <div class="hero-content" data-aos="fade-right">
+                <p class="eyebrow">ELECTRONICS & COMMUNICATION ENGINEER</p>
+                <h1>Hey, I'm <span>Mathan!👋</span></h1>
+                <p>Motivated ECE student with hands-on experience in embedded systems, IoT prototyping, and circuit design. I solve technical problems with creativity and build practical solutions for telecom and automation applications.</p>
+                <div class="buttons">
+                    <a class="btn btn-primary" href="Mathan resume.pdf" download>Download CV</a>
+                    <a class="btn btn-secondary" href="contact.html">Contact Me</a>
+                </div>
+                <div class="shortcut-row" data-aos="fade-up" data-aos-delay="100">
+                    <a href="https://github.com/mathans02052006-cpu" target="_blank" aria-label="GitHub profile"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/mathan-s-b21144348" target="_blank" aria-label="LinkedIn profile"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.hackerrank.com/" target="_blank" aria-label="Hackerrank profile"><i class="fa-brands fa-hackerrank"></i></a>
+                </div>
+            </div>
+            <div class="hero-card" data-aos="fade-left">
+                <img class="profile-photo large-photo" src="mathan.jpeg" alt="Mathan S profile photo">
+            </div>
+        </section>
+        <section class="overview" data-aos="fade-up">
+            <div class="overview-card">
+                <h2>What I bring</h2>
+                <p>Strong fundamentals in C, Java, Python, analog and digital electronics, and microcontroller development. Completed internships in telecom and embedded systems, presented a technical paper, and earned a Java programming certification.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>2</h3>
+                    <p>Internships</p>
+                </div>
+                <div class="stat-card">
+                    <h3>8.3</h3>
+                    <p>CGPA</p>
+                </div>
+                <div class="stat-card">
+                    <h3>4</h3>
+                    <p>Core areas</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 0,
+            duration: 800,
+            once: true
+        });
+    </script>
+</body>
+
+</html>
